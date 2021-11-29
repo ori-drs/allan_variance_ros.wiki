@@ -4,11 +4,11 @@ There are many sources of noise which affects IMUs. The Allan Variance plot is d
 
 IMU noise parameter                                       | Variable | Note
 ----------------------------------------------------------|----------|-----------
-quantization noise coefficient                            | Q              |
-gyro angle random walk (rate white noise) coefficient | N  | Often referred to as Angle Random Walk (For Gyros) and sometimes Velocity Random Walk (For accelerometers.) This is because when white noise is integrated it results in a random walk.
-gyro bias instability coefficient | B                      | This is often incorrectly used as the sigma for changing bias. The reason is either because of a mistake (the name is misleading) or because it is in fact a good approximation of the correct parameter and is easier to calculate. 
-gyro rate random walk coefficient | K                      | This is the correct variable for the sigma of the randomly changing bias
-gyro ramp coefficient | R                                  |
+Quantization noise                            | Q              |
+White Noise | N  | Often referred to as Angle Random Walk (For Gyros) and sometimes Velocity Random Walk (For accelerometers.) This is because when white noise is integrated it results in a random walk.
+Bias Instability | B                      | This is often incorrectly used as the sigma for changing bias. The reason is either because of a mistake (the name is misleading) or because it is in fact a good approximation of the correct parameter and is easier to calculate. 
+Random Walk | K                      | This is the correct variable for the sigma of the randomly changing bias
+Ramp error | R                                  |
 
 
 See also:
